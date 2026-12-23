@@ -1,5 +1,7 @@
 # 콩잎 분류 AI 서비스 (ResNet18 · FastAPI · Celery · Redis · PostgreSQL)
 
+[![자동 시험](https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi/actions/workflows/test.yml/badge.svg)](https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi/actions/workflows/test.yml)
+
 > ResNet-18을 Fine-tuning해 콩잎 병해 3종을 분류하고, 같은 모델을 **동기 API**와 **비동기(Celery) API**로 서비스한 뒤 두 방식의 성능을 같은 조건에서 직접 측정·비교한 프로젝트
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
